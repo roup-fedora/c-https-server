@@ -1,0 +1,6 @@
+
+.git/
+build/
+cmake-build-debug/
+cmake-build-release/
+test_logs/
