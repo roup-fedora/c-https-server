@@ -1,6 +1,15 @@
 
 .git/
+
 build/
 cmake-build-debug/
 cmake-build-release/
 test_logs/
+
+.cache/
+compile_commands.json
+
+.idea/
+.zed/
+.helix/
+.vscode/

@@ -1,0 +1,4 @@
+CompileFlags:
+  Add:
+    - -Iincludes
+    - -std=c23

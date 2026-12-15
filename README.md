@@ -31,12 +31,15 @@ OR
 
 1. Build the project (see above).
 2. Run the executable from the project root:
-   ```bash
-  ./build/tcp_server
-  
-3. 
-
+   ```bash  
+   ./build/tcp_server
+   ```
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](license) file for details.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE.md) file for details.
+
+## Local HTTPS setup
+Run `./scripts/gen-dev-cert.sh` in the directory you launch the server from
+(usually the build directory, alongside `www/`). Then visit https://localhost:8443/
+and accept the self-signed certificate warning.
